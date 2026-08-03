@@ -1,0 +1,11 @@
+_pycache_/
+*.pyc
+*.pyo
+build/
+devel/
+*.bag
+*.mp4
+*.pth
+*.weights
+.idea/
+.vscode/
